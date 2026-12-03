@@ -5,7 +5,7 @@ Static website for Virgin River Dental (St. George, UT), served by GitHub Pages.
 This branch is the **preview** build for virgin.elevatepractices.com: it is set to `noindex` and `robots.txt` blocks crawlers, and analytics are off, so it cannot compete with the live site in search.
 
 - Every old WordPress URL keeps its path, title, meta description and canonical (canonicals point to virginriverdental.com).
-- `/book/` forwards to online booking (new patients); `/vote/` forwards to the Best of Southern Utah ballot.
+- `/book/` forwards to online booking (new patients); `/vote/` forwards to the Best of Southern Utah ballot; `/apply/` (and `/es/apply/`) forwards to the hiring Typeform (Virgin River Dental Job Application).
 - GoHighLevel (LeadConnector) chat widget is on every page; Privacy Policy and Terms include the texting terms needed for A2P.
 
 ## Launch checklist
